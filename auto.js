@@ -13,12 +13,12 @@ window.AUTO = {
   "3485398969": {
    "titulo": "Sun portal aesthetic",
    "arquivo": "https://images.steamusercontent.com/ugc/9943803298564004466/7763DCCCC6723D56F2E4B229176CC1A51116EF35/",
-   "inscritos": 36095
+   "inscritos": 36097
   },
   "3481495704": {
    "titulo": "Hello World - Minimalist",
    "arquivo": "https://images.steamusercontent.com/ugc/16133870889357351716/33DDDF363E851DE7BBAEC3DA3953BB4372335E73/",
-   "inscritos": 421
+   "inscritos": 422
   },
   "3481460798": {
    "titulo": "Minecraft cozy rain",
@@ -33,12 +33,12 @@ window.AUTO = {
   "3477164151": {
    "titulo": "TR Ascension Counter-Strike 2 Off by default",
    "arquivo": "https://images.steamusercontent.com/ugc/15616564980093474458/1881D14B691941FCEB266E8B0D9DD85AF42F0335/",
-   "inscritos": 653
+   "inscritos": 654
   },
   "3477149311": {
    "titulo": "Anime Girl Summer Serenity",
    "arquivo": "https://images.steamusercontent.com/ugc/16804912935826713468/572B515D0BBD53D31FAAA15E8BC4C66CA5AF4D27/",
-   "inscritos": 5280
+   "inscritos": 5279
   },
   "3450061515": {
    "titulo": "Night gas station",
@@ -48,7 +48,7 @@ window.AUTO = {
   "3434247972": {
    "titulo": "Jdm at Gas Station",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813293581081/E18D4536768806FA07F190EC8AA28E08C034F42B/",
-   "inscritos": 53565
+   "inscritos": 53567
   },
   "3431714819": {
    "titulo": "Travis Scott - Cactus Jack",
@@ -63,7 +63,7 @@ window.AUTO = {
   "3431641168": {
    "titulo": "Heartless",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813283803276/39FFF7F79F301A5076B048A9544B4B8A4ACAB46B/",
-   "inscritos": 13662
+   "inscritos": 13663
   },
   "3430494363": {
    "titulo": "Maokai Totemic",
@@ -108,7 +108,7 @@ window.AUTO = {
   "3429459700": {
    "titulo": "Anime Girl",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276539486478/D9853A7AB02743E168DCFAF4EAAA19609ED10B63/",
-   "inscritos": 135883
+   "inscritos": 135884
   },
   "3429391484": {
    "titulo": "Naruto Nike",
@@ -153,7 +153,7 @@ window.AUTO = {
   "3363564780": {
    "titulo": "Nissan Skyline R34 GT-R",
    "arquivo": "https://images.steamusercontent.com/ugc/38937300299721280/1A497B157C809E2E10D4F4C5CFAF27F8249EAF3D/",
-   "inscritos": 1305
+   "inscritos": 1306
   },
   "3363539437": {
    "titulo": "Sukuna Jujutsu",
@@ -173,7 +173,7 @@ window.AUTO = {
   "3320318415": {
    "titulo": "Mangekyou Sharingan into Rinnegan - Naruto",
    "arquivo": "https://images.steamusercontent.com/ugc/2390935860965624320/A119D7CF4B1D349D25EB224B7AF20E6B5FACC5AC/",
-   "inscritos": 4557
+   "inscritos": 4558
   },
   "3320284444": {
    "titulo": "Shovel Knight Campfire - - Cozy",
@@ -193,7 +193,7 @@ window.AUTO = {
   "3257024148": {
    "titulo": "Pain - Rinnegan",
    "arquivo": "https://images.steamusercontent.com/ugc/2485503208843014788/65DABCFD7ADC655FC09D8AA107C979136AB45D0D/",
-   "inscritos": 63775
+   "inscritos": 63778
   },
   "3246186638": {
    "titulo": "Juice WRLD 999 - Car",
@@ -263,12 +263,12 @@ window.AUTO = {
   "3031570425": {
    "titulo": "Sunset at beach - Retrowave | Chill Wave Sound",
    "arquivo": "https://images.steamusercontent.com/ugc/2013727032342206333/DACC41A325F3D9D8E0C5DA855F15B3387297DB02/",
-   "inscritos": 27782
+   "inscritos": 27784
   },
   "3028781220": {
    "titulo": "Starfield Exploring Planets - Clock",
    "arquivo": "https://images.steamusercontent.com/ugc/2013726588044051986/A7369CC73872D6843D38BE66CEC628284618EE35/",
-   "inscritos": 45398
+   "inscritos": 45397
   },
   "3028310305": {
    "titulo": "Into the Starfield - |Audio Visualizer",
@@ -293,7 +293,7 @@ window.AUTO = {
   "3019953777": {
    "titulo": "Lucy Cyberpunk - | Rain | Cozy | Chill Rain Sound | Clock",
    "arquivo": "https://images.steamusercontent.com/ugc/2013725870353422979/70D6B6717FA7EBB65135458E36265EDF68F19FDB/",
-   "inscritos": 35727
+   "inscritos": 35729
   },
   "3019847273": {
    "titulo": "Soul Fighter Pyke - League of Legends",
@@ -306,7 +306,7 @@ window.AUTO = {
    "inscritos": 854
   }
  },
- "data": "December 24, 2026",
+ "data": "December 25, 2026",
  "arquivos": [
   {
    "titulo": "Deagle Efficiency",
