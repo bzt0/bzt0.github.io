@@ -3,7 +3,7 @@ window.AUTO = {
   "3226114742": {
    "titulo": "Ghost - Call of Duty",
    "arquivo": "https://images.steamusercontent.com/ugc/2509143301625196105/6C8F3F71937CCB493A0D7A90012775AD008C5703/",
-   "inscritos": 92584
+   "inscritos": 92583
   },
   "3827106844": {
    "titulo": "Dragon Ball Gogeta Blue - Starry Sky",
@@ -13,7 +13,7 @@ window.AUTO = {
   "3485398969": {
    "titulo": "Sun portal aesthetic",
    "arquivo": "https://images.steamusercontent.com/ugc/9943803298564004466/7763DCCCC6723D56F2E4B229176CC1A51116EF35/",
-   "inscritos": 36104
+   "inscritos": 36105
   },
   "3481495704": {
    "titulo": "Hello World - Minimalist",
@@ -73,7 +73,7 @@ window.AUTO = {
   "3430416096": {
    "titulo": "Malphite Shamrock / Malph WhatsApp - League of Legends",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813279263499/0FA3D1A96674B05B9A0D95C21ED3D94FD919915F/",
-   "inscritos": 3221
+   "inscritos": 3222
   },
   "3429932391": {
    "titulo": "Spider man NK",
@@ -108,7 +108,7 @@ window.AUTO = {
   "3429459700": {
    "titulo": "Anime Girl",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276539486478/D9853A7AB02743E168DCFAF4EAAA19609ED10B63/",
-   "inscritos": 135894
+   "inscritos": 135899
   },
   "3429391484": {
    "titulo": "Naruto Nike",
@@ -248,7 +248,7 @@ window.AUTO = {
   "3226206024": {
    "titulo": "Night at Stardew Valley",
    "arquivo": "https://images.steamusercontent.com/ugc/2509143301625798069/BCF8C3552C87B83963251B96791737386910A15E/",
-   "inscritos": 1070
+   "inscritos": 1071
   },
   "3175665995": {
    "titulo": "Kame House / Kid Goku - Clock",
@@ -263,7 +263,7 @@ window.AUTO = {
   "3031570425": {
    "titulo": "Sunset at beach - Retrowave | Chill Wave Sound",
    "arquivo": "https://images.steamusercontent.com/ugc/2013727032342206333/DACC41A325F3D9D8E0C5DA855F15B3387297DB02/",
-   "inscritos": 27786
+   "inscritos": 27787
   },
   "3028781220": {
    "titulo": "Starfield Exploring Planets - Clock",
@@ -303,7 +303,7 @@ window.AUTO = {
   "3016694636": {
    "titulo": "Soul Fighter Shaco - League of Lengends",
    "arquivo": "https://images.steamusercontent.com/ugc/2013724285345685923/46270CF42F35A09A60DEABD6A6D779C82E19E41C/",
-   "inscritos": 854
+   "inscritos": 853
   }
  },
  "data": "December 25, 2026",
