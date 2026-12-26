@@ -3,7 +3,7 @@ window.AUTO = {
   "3226114742": {
    "titulo": "Ghost - Call of Duty",
    "arquivo": "https://images.steamusercontent.com/ugc/2509143301625196105/6C8F3F71937CCB493A0D7A90012775AD008C5703/",
-   "inscritos": 92604
+   "inscritos": 92606
   },
   "3827106844": {
    "titulo": "Dragon Ball Gogeta Blue - Starry Sky",
@@ -13,7 +13,7 @@ window.AUTO = {
   "3485398969": {
    "titulo": "Sun portal aesthetic",
    "arquivo": "https://images.steamusercontent.com/ugc/9943803298564004466/7763DCCCC6723D56F2E4B229176CC1A51116EF35/",
-   "inscritos": 36139
+   "inscritos": 36143
   },
   "3481495704": {
    "titulo": "Hello World - Minimalist",
@@ -23,7 +23,7 @@ window.AUTO = {
   "3481460798": {
    "titulo": "Minecraft cozy rain",
    "arquivo": "https://images.steamusercontent.com/ugc/13083784328659505209/D119957F4234A13BBA1584463B74B22D3DEFA75D/",
-   "inscritos": 547
+   "inscritos": 548
   },
   "3481428804": {
    "titulo": "Moonlit Silence",
@@ -38,7 +38,7 @@ window.AUTO = {
   "3477149311": {
    "titulo": "Anime Girl Summer Serenity",
    "arquivo": "https://images.steamusercontent.com/ugc/16804912935826713468/572B515D0BBD53D31FAAA15E8BC4C66CA5AF4D27/",
-   "inscritos": 5275
+   "inscritos": 5274
   },
   "3450061515": {
    "titulo": "Night gas station",
@@ -48,7 +48,7 @@ window.AUTO = {
   "3434247972": {
    "titulo": "Jdm at Gas Station",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813293581081/E18D4536768806FA07F190EC8AA28E08C034F42B/",
-   "inscritos": 53595
+   "inscritos": 53596
   },
   "3431714819": {
    "titulo": "Travis Scott - Cactus Jack",
@@ -108,7 +108,7 @@ window.AUTO = {
   "3429459700": {
    "titulo": "Anime Girl",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276539486478/D9853A7AB02743E168DCFAF4EAAA19609ED10B63/",
-   "inscritos": 135927
+   "inscritos": 135928
   },
   "3429391484": {
    "titulo": "Naruto Nike",
@@ -123,12 +123,12 @@ window.AUTO = {
   "3424232879": {
    "titulo": "Topographic Effect",
    "arquivo": "https://images.steamusercontent.com/ugc/38945545055933700/7FA85F069C018E461B9D8A3748894D92E622DB99/",
-   "inscritos": 356
+   "inscritos": 357
   },
   "3423917649": {
    "titulo": "Black Topographic",
    "arquivo": "https://images.steamusercontent.com/ugc/38945545054656098/6B92B5E212F47E6B002550D618BF5D2D9FFD669A/",
-   "inscritos": 1414
+   "inscritos": 1415
   },
   "3373234644": {
    "titulo": "Ekko at Zaun - Arcane/League of legends",
@@ -198,7 +198,7 @@ window.AUTO = {
   "3246186638": {
    "titulo": "Juice WRLD 999 - Car",
    "arquivo": "https://images.steamusercontent.com/ugc/2505767505403627896/85CC3833D8765076DE0C29F290F135617FB85B00/",
-   "inscritos": 115
+   "inscritos": 116
   },
   "3235541339": {
    "titulo": "Scaled and Icy - Twenty one Pilots",
@@ -268,7 +268,7 @@ window.AUTO = {
   "3028781220": {
    "titulo": "Starfield Exploring Planets - Clock",
    "arquivo": "https://images.steamusercontent.com/ugc/2013726588044051986/A7369CC73872D6843D38BE66CEC628284618EE35/",
-   "inscritos": 45391
+   "inscritos": 45390
   },
   "3028310305": {
    "titulo": "Into the Starfield - |Audio Visualizer",
