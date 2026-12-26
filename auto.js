@@ -13,7 +13,7 @@ window.AUTO = {
   "3485398969": {
    "titulo": "Sun portal aesthetic",
    "arquivo": "https://images.steamusercontent.com/ugc/9943803298564004466/7763DCCCC6723D56F2E4B229176CC1A51116EF35/",
-   "inscritos": 36138
+   "inscritos": 36139
   },
   "3481495704": {
    "titulo": "Hello World - Minimalist",
@@ -58,7 +58,7 @@ window.AUTO = {
   "3431686902": {
    "titulo": "Graduation - Kanye West",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813283945708/B4D5234AA5FE5B34C53986AF5790FFEF433DBD9C/",
-   "inscritos": 5978
+   "inscritos": 5977
   },
   "3431641168": {
    "titulo": "Heartless",
@@ -108,7 +108,7 @@ window.AUTO = {
   "3429459700": {
    "titulo": "Anime Girl",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276539486478/D9853A7AB02743E168DCFAF4EAAA19609ED10B63/",
-   "inscritos": 135917
+   "inscritos": 135923
   },
   "3429391484": {
    "titulo": "Naruto Nike",
@@ -263,7 +263,7 @@ window.AUTO = {
   "3031570425": {
    "titulo": "Sunset at beach - Retrowave | Chill Wave Sound",
    "arquivo": "https://images.steamusercontent.com/ugc/2013727032342206333/DACC41A325F3D9D8E0C5DA855F15B3387297DB02/",
-   "inscritos": 27793
+   "inscritos": 27795
   },
   "3028781220": {
    "titulo": "Starfield Exploring Planets - Clock",
@@ -288,12 +288,12 @@ window.AUTO = {
   "3022370556": {
    "titulo": "Studying & Chill Room | Ambient Sound | Customizable",
    "arquivo": "https://images.steamusercontent.com/ugc/2013725146865607735/A79CDA60115D87C6DD0EADD88FC89664DE596C6A/",
-   "inscritos": 695
+   "inscritos": 696
   },
   "3019953777": {
    "titulo": "Lucy Cyberpunk - | Rain | Cozy | Chill Rain Sound | Clock",
    "arquivo": "https://images.steamusercontent.com/ugc/2013725870353422979/70D6B6717FA7EBB65135458E36265EDF68F19FDB/",
-   "inscritos": 35730
+   "inscritos": 35731
   },
   "3019847273": {
    "titulo": "Soul Fighter Pyke - League of Legends",
