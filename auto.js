@@ -13,7 +13,7 @@ window.AUTO = {
   "3485398969": {
    "titulo": "Sun portal aesthetic",
    "arquivo": "https://images.steamusercontent.com/ugc/9943803298564004466/7763DCCCC6723D56F2E4B229176CC1A51116EF35/",
-   "inscritos": 36131
+   "inscritos": 36133
   },
   "3481495704": {
    "titulo": "Hello World - Minimalist",
@@ -33,12 +33,12 @@ window.AUTO = {
   "3477164151": {
    "titulo": "TR Ascension Counter-Strike 2 Off by default",
    "arquivo": "https://images.steamusercontent.com/ugc/15616564980093474458/1881D14B691941FCEB266E8B0D9DD85AF42F0335/",
-   "inscritos": 656
+   "inscritos": 657
   },
   "3477149311": {
    "titulo": "Anime Girl Summer Serenity",
    "arquivo": "https://images.steamusercontent.com/ugc/16804912935826713468/572B515D0BBD53D31FAAA15E8BC4C66CA5AF4D27/",
-   "inscritos": 5278
+   "inscritos": 5277
   },
   "3450061515": {
    "titulo": "Night gas station",
@@ -48,7 +48,7 @@ window.AUTO = {
   "3434247972": {
    "titulo": "Jdm at Gas Station",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813293581081/E18D4536768806FA07F190EC8AA28E08C034F42B/",
-   "inscritos": 53588
+   "inscritos": 53590
   },
   "3431714819": {
    "titulo": "Travis Scott - Cactus Jack",
@@ -58,7 +58,7 @@ window.AUTO = {
   "3431686902": {
    "titulo": "Graduation - Kanye West",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813283945708/B4D5234AA5FE5B34C53986AF5790FFEF433DBD9C/",
-   "inscritos": 5975
+   "inscritos": 5976
   },
   "3431641168": {
    "titulo": "Heartless",
@@ -108,7 +108,7 @@ window.AUTO = {
   "3429459700": {
    "titulo": "Anime Girl",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276539486478/D9853A7AB02743E168DCFAF4EAAA19609ED10B63/",
-   "inscritos": 135911
+   "inscritos": 135914
   },
   "3429391484": {
    "titulo": "Naruto Nike",
@@ -123,7 +123,7 @@ window.AUTO = {
   "3424232879": {
    "titulo": "Topographic Effect",
    "arquivo": "https://images.steamusercontent.com/ugc/38945545055933700/7FA85F069C018E461B9D8A3748894D92E622DB99/",
-   "inscritos": 355
+   "inscritos": 356
   },
   "3423917649": {
    "titulo": "Black Topographic",
@@ -193,7 +193,7 @@ window.AUTO = {
   "3257024148": {
    "titulo": "Pain - Rinnegan",
    "arquivo": "https://images.steamusercontent.com/ugc/2485503208843014788/65DABCFD7ADC655FC09D8AA107C979136AB45D0D/",
-   "inscritos": 63884
+   "inscritos": 63887
   },
   "3246186638": {
    "titulo": "Juice WRLD 999 - Car",
@@ -233,22 +233,22 @@ window.AUTO = {
   "3227008399": {
    "titulo": "Night Moon Anime Girl",
    "arquivo": "https://images.steamusercontent.com/ugc/2509143301631057632/40DBE106FE67035D4329892C4F0C00E4689BD374/",
-   "inscritos": 231
+   "inscritos": 230
   },
   "3226926022": {
    "titulo": "Ahri - League of Legends",
    "arquivo": "https://images.steamusercontent.com/ugc/2509143301630552009/12DB89869386E1256F84AC891DA86C3B273982EC/",
-   "inscritos": 1577
+   "inscritos": 1576
   },
   "3226342952": {
    "titulo": "Yasuo at Sunrise - League of Legends",
    "arquivo": "https://images.steamusercontent.com/ugc/2509143301626884853/F48568E4B348975E9FE0A9D8E8EEAC2BBD513C04/",
-   "inscritos": 113
+   "inscritos": 112
   },
   "3226206024": {
    "titulo": "Night at Stardew Valley",
    "arquivo": "https://images.steamusercontent.com/ugc/2509143301625798069/BCF8C3552C87B83963251B96791737386910A15E/",
-   "inscritos": 1072
+   "inscritos": 1071
   },
   "3175665995": {
    "titulo": "Kame House / Kid Goku - Clock",
@@ -268,7 +268,7 @@ window.AUTO = {
   "3028781220": {
    "titulo": "Starfield Exploring Planets - Clock",
    "arquivo": "https://images.steamusercontent.com/ugc/2013726588044051986/A7369CC73872D6843D38BE66CEC628284618EE35/",
-   "inscritos": 45392
+   "inscritos": 45391
   },
   "3028310305": {
    "titulo": "Into the Starfield - |Audio Visualizer",
@@ -293,7 +293,7 @@ window.AUTO = {
   "3019953777": {
    "titulo": "Lucy Cyberpunk - | Rain | Cozy | Chill Rain Sound | Clock",
    "arquivo": "https://images.steamusercontent.com/ugc/2013725870353422979/70D6B6717FA7EBB65135458E36265EDF68F19FDB/",
-   "inscritos": 35728
+   "inscritos": 35726
   },
   "3019847273": {
    "titulo": "Soul Fighter Pyke - League of Legends",
