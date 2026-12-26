@@ -3,7 +3,7 @@ window.AUTO = {
   "3226114742": {
    "titulo": "Ghost - Call of Duty",
    "arquivo": "https://images.steamusercontent.com/ugc/2509143301625196105/6C8F3F71937CCB493A0D7A90012775AD008C5703/",
-   "inscritos": 92608
+   "inscritos": 92607
   },
   "3827106844": {
    "titulo": "Dragon Ball Gogeta Blue - Starry Sky",
@@ -13,7 +13,7 @@ window.AUTO = {
   "3485398969": {
    "titulo": "Sun portal aesthetic",
    "arquivo": "https://images.steamusercontent.com/ugc/9943803298564004466/7763DCCCC6723D56F2E4B229176CC1A51116EF35/",
-   "inscritos": 36158
+   "inscritos": 36161
   },
   "3481495704": {
    "titulo": "Hello World - Minimalist",
@@ -63,7 +63,7 @@ window.AUTO = {
   "3431641168": {
    "titulo": "Heartless",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813283803276/39FFF7F79F301A5076B048A9544B4B8A4ACAB46B/",
-   "inscritos": 13666
+   "inscritos": 13668
   },
   "3430494363": {
    "titulo": "Maokai Totemic",
@@ -173,7 +173,7 @@ window.AUTO = {
   "3320318415": {
    "titulo": "Mangekyou Sharingan into Rinnegan - Naruto",
    "arquivo": "https://images.steamusercontent.com/ugc/2390935860965624320/A119D7CF4B1D349D25EB224B7AF20E6B5FACC5AC/",
-   "inscritos": 4583
+   "inscritos": 4584
   },
   "3320284444": {
    "titulo": "Shovel Knight Campfire - - Cozy",
@@ -193,7 +193,7 @@ window.AUTO = {
   "3257024148": {
    "titulo": "Pain - Rinnegan",
    "arquivo": "https://images.steamusercontent.com/ugc/2485503208843014788/65DABCFD7ADC655FC09D8AA107C979136AB45D0D/",
-   "inscritos": 63928
+   "inscritos": 63933
   },
   "3246186638": {
    "titulo": "Juice WRLD 999 - Car",
@@ -278,7 +278,7 @@ window.AUTO = {
   "3025154861": {
    "titulo": "Minecraft Cozy House by Lake | Lake Sound |Clock | Customizable",
    "arquivo": "https://images.steamusercontent.com/ugc/2013726310655060401/256ABA73FD2FF651BBE104A2B4C42F8F7C4E9BD6/",
-   "inscritos": 2539
+   "inscritos": 2540
   },
   "3022402231": {
    "titulo": "La Tribonera - a tribo cuida da tribo",
@@ -293,7 +293,7 @@ window.AUTO = {
   "3019953777": {
    "titulo": "Lucy Cyberpunk - | Rain | Cozy | Chill Rain Sound | Clock",
    "arquivo": "https://images.steamusercontent.com/ugc/2013725870353422979/70D6B6717FA7EBB65135458E36265EDF68F19FDB/",
-   "inscritos": 35735
+   "inscritos": 35736
   },
   "3019847273": {
    "titulo": "Soul Fighter Pyke - League of Legends",
