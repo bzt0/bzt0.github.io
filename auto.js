@@ -13,7 +13,7 @@ window.AUTO = {
   "3485398969": {
    "titulo": "Sun portal aesthetic",
    "arquivo": "https://images.steamusercontent.com/ugc/9943803298564004466/7763DCCCC6723D56F2E4B229176CC1A51116EF35/",
-   "inscritos": 36143
+   "inscritos": 36144
   },
   "3481495704": {
    "titulo": "Hello World - Minimalist",
@@ -28,7 +28,7 @@ window.AUTO = {
   "3481428804": {
    "titulo": "Moonlit Silence",
    "arquivo": "https://images.steamusercontent.com/ugc/14698767706506314629/BA1970C6FF6B6F2062391B0A9CC0CC87BE9DDF59/",
-   "inscritos": 411
+   "inscritos": 412
   },
   "3477164151": {
    "titulo": "TR Ascension Counter-Strike 2 Off by default",
@@ -38,7 +38,7 @@ window.AUTO = {
   "3477149311": {
    "titulo": "Anime Girl Summer Serenity",
    "arquivo": "https://images.steamusercontent.com/ugc/16804912935826713468/572B515D0BBD53D31FAAA15E8BC4C66CA5AF4D27/",
-   "inscritos": 5274
+   "inscritos": 5273
   },
   "3450061515": {
    "titulo": "Night gas station",
@@ -48,7 +48,7 @@ window.AUTO = {
   "3434247972": {
    "titulo": "Jdm at Gas Station",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813293581081/E18D4536768806FA07F190EC8AA28E08C034F42B/",
-   "inscritos": 53596
+   "inscritos": 53599
   },
   "3431714819": {
    "titulo": "Travis Scott - Cactus Jack",
@@ -58,7 +58,7 @@ window.AUTO = {
   "3431686902": {
    "titulo": "Graduation - Kanye West",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813283945708/B4D5234AA5FE5B34C53986AF5790FFEF433DBD9C/",
-   "inscritos": 5979
+   "inscritos": 5980
   },
   "3431641168": {
    "titulo": "Heartless",
@@ -108,7 +108,7 @@ window.AUTO = {
   "3429459700": {
    "titulo": "Anime Girl",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276539486478/D9853A7AB02743E168DCFAF4EAAA19609ED10B63/",
-   "inscritos": 135928
+   "inscritos": 135930
   },
   "3429391484": {
    "titulo": "Naruto Nike",
@@ -173,7 +173,7 @@ window.AUTO = {
   "3320318415": {
    "titulo": "Mangekyou Sharingan into Rinnegan - Naruto",
    "arquivo": "https://images.steamusercontent.com/ugc/2390935860965624320/A119D7CF4B1D349D25EB224B7AF20E6B5FACC5AC/",
-   "inscritos": 4577
+   "inscritos": 4580
   },
   "3320284444": {
    "titulo": "Shovel Knight Campfire - - Cozy",
@@ -193,7 +193,7 @@ window.AUTO = {
   "3257024148": {
    "titulo": "Pain - Rinnegan",
    "arquivo": "https://images.steamusercontent.com/ugc/2485503208843014788/65DABCFD7ADC655FC09D8AA107C979136AB45D0D/",
-   "inscritos": 63898
+   "inscritos": 63900
   },
   "3246186638": {
    "titulo": "Juice WRLD 999 - Car",
@@ -208,7 +208,7 @@ window.AUTO = {
   "3232933731": {
    "titulo": "Yasuo in Ionia - League of Legends",
    "arquivo": "https://images.steamusercontent.com/ugc/2501262712384669867/AD12E81CFD7B735890D5CC7BD0B532E9FEF9118A/",
-   "inscritos": 1358
+   "inscritos": 1359
   },
   "3232845365": {
    "titulo": "ＢＡＲＴ ＯＮ ＴＨＥ ＲＯＡＤ",
