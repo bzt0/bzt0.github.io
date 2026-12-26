@@ -3,7 +3,7 @@ window.AUTO = {
   "3226114742": {
    "titulo": "Ghost - Call of Duty",
    "arquivo": "https://images.steamusercontent.com/ugc/2509143301625196105/6C8F3F71937CCB493A0D7A90012775AD008C5703/",
-   "inscritos": 92597
+   "inscritos": 92596
   },
   "3827106844": {
    "titulo": "Dragon Ball Gogeta Blue - Starry Sky",
@@ -13,7 +13,7 @@ window.AUTO = {
   "3485398969": {
    "titulo": "Sun portal aesthetic",
    "arquivo": "https://images.steamusercontent.com/ugc/9943803298564004466/7763DCCCC6723D56F2E4B229176CC1A51116EF35/",
-   "inscritos": 36122
+   "inscritos": 36124
   },
   "3481495704": {
    "titulo": "Hello World - Minimalist",
@@ -58,7 +58,7 @@ window.AUTO = {
   "3431686902": {
    "titulo": "Graduation - Kanye West",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813283945708/B4D5234AA5FE5B34C53986AF5790FFEF433DBD9C/",
-   "inscritos": 5965
+   "inscritos": 5968
   },
   "3431641168": {
    "titulo": "Heartless",
@@ -73,7 +73,7 @@ window.AUTO = {
   "3430416096": {
    "titulo": "Malphite Shamrock / Malph WhatsApp - League of Legends",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813279263499/0FA3D1A96674B05B9A0D95C21ED3D94FD919915F/",
-   "inscritos": 3221
+   "inscritos": 3222
   },
   "3429932391": {
    "titulo": "Spider man NK",
@@ -88,7 +88,7 @@ window.AUTO = {
   "3429846597": {
    "titulo": "Sasuke Uchiha",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276541053826/DEE698BD1D3D214BBDCAB1DAC8EF8C85CD18ADCB/",
-   "inscritos": 3279
+   "inscritos": 3278
   },
   "3429832628": {
    "titulo": "Azir - The Emperor",
@@ -108,7 +108,7 @@ window.AUTO = {
   "3429459700": {
    "titulo": "Anime Girl",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276539486478/D9853A7AB02743E168DCFAF4EAAA19609ED10B63/",
-   "inscritos": 135906
+   "inscritos": 135907
   },
   "3429391484": {
    "titulo": "Naruto Nike",
@@ -163,7 +163,7 @@ window.AUTO = {
   "3363511881": {
    "titulo": "Itachi Uchiha Wallpaper",
    "arquivo": "https://images.steamusercontent.com/ugc/38937300299567856/35633E70F4F282E4BDAB32343E535205BBBF9ABB/",
-   "inscritos": 1321
+   "inscritos": 1322
   },
   "3326063480": {
    "titulo": "Itachi - Sharingan",
@@ -173,7 +173,7 @@ window.AUTO = {
   "3320318415": {
    "titulo": "Mangekyou Sharingan into Rinnegan - Naruto",
    "arquivo": "https://images.steamusercontent.com/ugc/2390935860965624320/A119D7CF4B1D349D25EB224B7AF20E6B5FACC5AC/",
-   "inscritos": 4572
+   "inscritos": 4575
   },
   "3320284444": {
    "titulo": "Shovel Knight Campfire - - Cozy",
@@ -193,7 +193,7 @@ window.AUTO = {
   "3257024148": {
    "titulo": "Pain - Rinnegan",
    "arquivo": "https://images.steamusercontent.com/ugc/2485503208843014788/65DABCFD7ADC655FC09D8AA107C979136AB45D0D/",
-   "inscritos": 63870
+   "inscritos": 63872
   },
   "3246186638": {
    "titulo": "Juice WRLD 999 - Car",
