@@ -3,7 +3,7 @@ window.AUTO = {
   "3226114742": {
    "titulo": "Ghost - Call of Duty",
    "arquivo": "https://images.steamusercontent.com/ugc/2509143301625196105/6C8F3F71937CCB493A0D7A90012775AD008C5703/",
-   "inscritos": 92621
+   "inscritos": 92627
   },
   "3827106844": {
    "titulo": "Dragon Ball Gogeta Blue - Starry Sky",
@@ -48,7 +48,7 @@ window.AUTO = {
   "3434247972": {
    "titulo": "Jdm at Gas Station",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813293581081/E18D4536768806FA07F190EC8AA28E08C034F42B/",
-   "inscritos": 53627
+   "inscritos": 53628
   },
   "3431714819": {
    "titulo": "Travis Scott - Cactus Jack",
@@ -63,7 +63,7 @@ window.AUTO = {
   "3431641168": {
    "titulo": "Heartless",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813283803276/39FFF7F79F301A5076B048A9544B4B8A4ACAB46B/",
-   "inscritos": 13674
+   "inscritos": 13673
   },
   "3430494363": {
    "titulo": "Maokai Totemic",
@@ -108,7 +108,7 @@ window.AUTO = {
   "3429459700": {
    "titulo": "Anime Girl",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276539486478/D9853A7AB02743E168DCFAF4EAAA19609ED10B63/",
-   "inscritos": 135958
+   "inscritos": 135961
   },
   "3429391484": {
    "titulo": "Naruto Nike",
@@ -128,27 +128,27 @@ window.AUTO = {
   "3423917649": {
    "titulo": "Black Topographic",
    "arquivo": "https://images.steamusercontent.com/ugc/38945545054656098/6B92B5E212F47E6B002550D618BF5D2D9FFD669A/",
-   "inscritos": 1420
+   "inscritos": 1421
   },
   "3373234644": {
    "titulo": "Ekko at Zaun - Arcane/League of legends",
    "arquivo": "https://images.steamusercontent.com/ugc/38939203301057751/4FFB3ACD6B2452891B8F958947CF398AA59C78C9/",
-   "inscritos": 766
+   "inscritos": 765
   },
   "3373000748": {
    "titulo": "Vi - Arcane /League of Legends",
    "arquivo": "https://images.steamusercontent.com/ugc/38939203300080145/7A950AB63F47D9DF4C532EF9E1B08888FE0D858E/",
-   "inscritos": 481
+   "inscritos": 480
   },
   "3372973683": {
    "titulo": "Jinx - Arcane / League of legends",
    "arquivo": "https://images.steamusercontent.com/ugc/38939203299978259/79784376A30512DA4D1CFF31DFE7C58AE69EB349/",
-   "inscritos": 684
+   "inscritos": 683
   },
   "3372963823": {
    "titulo": "Jayce - Arcane/League of Legends",
    "arquivo": "https://images.steamusercontent.com/ugc/38939203300003351/80B7AC350CE1869477636059F0378F86168911F9/",
-   "inscritos": 642
+   "inscritos": 641
   },
   "3363564780": {
    "titulo": "Nissan Skyline R34 GT-R",
@@ -168,12 +168,12 @@ window.AUTO = {
   "3326063480": {
    "titulo": "Itachi - Sharingan",
    "arquivo": "https://images.steamusercontent.com/ugc/2386432895668388295/1CE7755068E2AD27628AF495B9601A428015C6E7/",
-   "inscritos": 807
+   "inscritos": 808
   },
   "3320318415": {
    "titulo": "Mangekyou Sharingan into Rinnegan - Naruto",
    "arquivo": "https://images.steamusercontent.com/ugc/2390935860965624320/A119D7CF4B1D349D25EB224B7AF20E6B5FACC5AC/",
-   "inscritos": 4595
+   "inscritos": 4596
   },
   "3320284444": {
    "titulo": "Shovel Knight Campfire - - Cozy",
@@ -193,7 +193,7 @@ window.AUTO = {
   "3257024148": {
    "titulo": "Pain - Rinnegan",
    "arquivo": "https://images.steamusercontent.com/ugc/2485503208843014788/65DABCFD7ADC655FC09D8AA107C979136AB45D0D/",
-   "inscritos": 63995
+   "inscritos": 63999
   },
   "3246186638": {
    "titulo": "Juice WRLD 999 - Car",
@@ -268,7 +268,7 @@ window.AUTO = {
   "3028781220": {
    "titulo": "Starfield Exploring Planets - Clock",
    "arquivo": "https://images.steamusercontent.com/ugc/2013726588044051986/A7369CC73872D6843D38BE66CEC628284618EE35/",
-   "inscritos": 45381
+   "inscritos": 45382
   },
   "3028310305": {
    "titulo": "Into the Starfield - |Audio Visualizer",
@@ -293,7 +293,7 @@ window.AUTO = {
   "3019953777": {
    "titulo": "Lucy Cyberpunk - | Rain | Cozy | Chill Rain Sound | Clock",
    "arquivo": "https://images.steamusercontent.com/ugc/2013725870353422979/70D6B6717FA7EBB65135458E36265EDF68F19FDB/",
-   "inscritos": 35739
+   "inscritos": 35741
   },
   "3019847273": {
    "titulo": "Soul Fighter Pyke - League of Legends",
