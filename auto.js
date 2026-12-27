@@ -3,7 +3,7 @@ window.AUTO = {
   "3226114742": {
    "titulo": "Ghost - Call of Duty",
    "arquivo": "https://images.steamusercontent.com/ugc/2509143301625196105/6C8F3F71937CCB493A0D7A90012775AD008C5703/",
-   "inscritos": 92622
+   "inscritos": 92621
   },
   "3827106844": {
    "titulo": "Dragon Ball Gogeta Blue - Starry Sky",
@@ -13,12 +13,12 @@ window.AUTO = {
   "3485398969": {
    "titulo": "Sun portal aesthetic",
    "arquivo": "https://images.steamusercontent.com/ugc/9943803298564004466/7763DCCCC6723D56F2E4B229176CC1A51116EF35/",
-   "inscritos": 36184
+   "inscritos": 36185
   },
   "3481495704": {
    "titulo": "Hello World - Minimalist",
    "arquivo": "https://images.steamusercontent.com/ugc/16133870889357351716/33DDDF363E851DE7BBAEC3DA3953BB4372335E73/",
-   "inscritos": 426
+   "inscritos": 425
   },
   "3481460798": {
    "titulo": "Minecraft cozy rain",
@@ -108,7 +108,7 @@ window.AUTO = {
   "3429459700": {
    "titulo": "Anime Girl",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276539486478/D9853A7AB02743E168DCFAF4EAAA19609ED10B63/",
-   "inscritos": 135956
+   "inscritos": 135958
   },
   "3429391484": {
    "titulo": "Naruto Nike",
@@ -128,7 +128,7 @@ window.AUTO = {
   "3423917649": {
    "titulo": "Black Topographic",
    "arquivo": "https://images.steamusercontent.com/ugc/38945545054656098/6B92B5E212F47E6B002550D618BF5D2D9FFD669A/",
-   "inscritos": 1421
+   "inscritos": 1420
   },
   "3373234644": {
    "titulo": "Ekko at Zaun - Arcane/League of legends",
@@ -173,7 +173,7 @@ window.AUTO = {
   "3320318415": {
    "titulo": "Mangekyou Sharingan into Rinnegan - Naruto",
    "arquivo": "https://images.steamusercontent.com/ugc/2390935860965624320/A119D7CF4B1D349D25EB224B7AF20E6B5FACC5AC/",
-   "inscritos": 4594
+   "inscritos": 4595
   },
   "3320284444": {
    "titulo": "Shovel Knight Campfire - - Cozy",
@@ -193,7 +193,7 @@ window.AUTO = {
   "3257024148": {
    "titulo": "Pain - Rinnegan",
    "arquivo": "https://images.steamusercontent.com/ugc/2485503208843014788/65DABCFD7ADC655FC09D8AA107C979136AB45D0D/",
-   "inscritos": 63990
+   "inscritos": 63995
   },
   "3246186638": {
    "titulo": "Juice WRLD 999 - Car",
@@ -203,7 +203,7 @@ window.AUTO = {
   "3235541339": {
    "titulo": "Scaled and Icy - Twenty one Pilots",
    "arquivo": "https://images.steamusercontent.com/ugc/2501262712401286097/BC650F98DBC95DBBA094DFA8E81773ACF6DAE62B/",
-   "inscritos": 302
+   "inscritos": 303
   },
   "3232933731": {
    "titulo": "Yasuo in Ionia - League of Legends",
