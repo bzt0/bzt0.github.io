@@ -3,7 +3,7 @@ window.AUTO = {
   "3226114742": {
    "titulo": "Ghost - Call of Duty",
    "arquivo": "https://images.steamusercontent.com/ugc/2509143301625196105/6C8F3F71937CCB493A0D7A90012775AD008C5703/",
-   "inscritos": 92620
+   "inscritos": 92621
   },
   "3827106844": {
    "titulo": "Dragon Ball Gogeta Blue - Starry Sky",
@@ -18,7 +18,7 @@ window.AUTO = {
   "3481495704": {
    "titulo": "Hello World - Minimalist",
    "arquivo": "https://images.steamusercontent.com/ugc/16133870889357351716/33DDDF363E851DE7BBAEC3DA3953BB4372335E73/",
-   "inscritos": 425
+   "inscritos": 426
   },
   "3481460798": {
    "titulo": "Minecraft cozy rain",
@@ -48,7 +48,7 @@ window.AUTO = {
   "3434247972": {
    "titulo": "Jdm at Gas Station",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813293581081/E18D4536768806FA07F190EC8AA28E08C034F42B/",
-   "inscritos": 53623
+   "inscritos": 53622
   },
   "3431714819": {
    "titulo": "Travis Scott - Cactus Jack",
@@ -88,7 +88,7 @@ window.AUTO = {
   "3429846597": {
    "titulo": "Sasuke Uchiha",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276541053826/DEE698BD1D3D214BBDCAB1DAC8EF8C85CD18ADCB/",
-   "inscritos": 3281
+   "inscritos": 3280
   },
   "3429832628": {
    "titulo": "Azir - The Emperor",
@@ -108,7 +108,7 @@ window.AUTO = {
   "3429459700": {
    "titulo": "Anime Girl",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276539486478/D9853A7AB02743E168DCFAF4EAAA19609ED10B63/",
-   "inscritos": 135950
+   "inscritos": 135951
   },
   "3429391484": {
    "titulo": "Naruto Nike",
@@ -248,7 +248,7 @@ window.AUTO = {
   "3226206024": {
    "titulo": "Night at Stardew Valley",
    "arquivo": "https://images.steamusercontent.com/ugc/2509143301625798069/BCF8C3552C87B83963251B96791737386910A15E/",
-   "inscritos": 1072
+   "inscritos": 1073
   },
   "3175665995": {
    "titulo": "Kame House / Kid Goku - Clock",
