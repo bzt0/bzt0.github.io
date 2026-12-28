@@ -3,7 +3,7 @@ window.AUTO = {
   "3226114742": {
    "titulo": "Ghost - Call of Duty",
    "arquivo": "https://images.steamusercontent.com/ugc/2509143301625196105/6C8F3F71937CCB493A0D7A90012775AD008C5703/",
-   "inscritos": 92641
+   "inscritos": 92639
   },
   "3827106844": {
    "titulo": "Dragon Ball Gogeta Blue - Starry Sky",
@@ -63,7 +63,7 @@ window.AUTO = {
   "3431641168": {
    "titulo": "Heartless",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813283803276/39FFF7F79F301A5076B048A9544B4B8A4ACAB46B/",
-   "inscritos": 13673
+   "inscritos": 13674
   },
   "3430494363": {
    "titulo": "Maokai Totemic",
@@ -78,7 +78,7 @@ window.AUTO = {
   "3429932391": {
    "titulo": "Spider man NK",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276541365677/6CF28E6FBE4817A760135E6B38FD3FFD4CEF7F1B/",
-   "inscritos": 692
+   "inscritos": 691
   },
   "3429906678": {
    "titulo": "Uzumaki Naruto うずまきナルト",
@@ -88,7 +88,7 @@ window.AUTO = {
   "3429846597": {
    "titulo": "Sasuke Uchiha",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276541053826/DEE698BD1D3D214BBDCAB1DAC8EF8C85CD18ADCB/",
-   "inscritos": 3287
+   "inscritos": 3288
   },
   "3429832628": {
    "titulo": "Azir - The Emperor",
@@ -108,7 +108,7 @@ window.AUTO = {
   "3429459700": {
    "titulo": "Anime Girl",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276539486478/D9853A7AB02743E168DCFAF4EAAA19609ED10B63/",
-   "inscritos": 135987
+   "inscritos": 135989
   },
   "3429391484": {
    "titulo": "Naruto Nike",
@@ -173,7 +173,7 @@ window.AUTO = {
   "3320318415": {
    "titulo": "Mangekyou Sharingan into Rinnegan - Naruto",
    "arquivo": "https://images.steamusercontent.com/ugc/2390935860965624320/A119D7CF4B1D349D25EB224B7AF20E6B5FACC5AC/",
-   "inscritos": 4609
+   "inscritos": 4610
   },
   "3320284444": {
    "titulo": "Shovel Knight Campfire - - Cozy",
@@ -193,7 +193,7 @@ window.AUTO = {
   "3257024148": {
    "titulo": "Pain - Rinnegan",
    "arquivo": "https://images.steamusercontent.com/ugc/2485503208843014788/65DABCFD7ADC655FC09D8AA107C979136AB45D0D/",
-   "inscritos": 64057
+   "inscritos": 64060
   },
   "3246186638": {
    "titulo": "Juice WRLD 999 - Car",
@@ -253,7 +253,7 @@ window.AUTO = {
   "3175665995": {
    "titulo": "Kame House / Kid Goku - Clock",
    "arquivo": "https://images.steamusercontent.com/ugc/2452844504659665939/4C4B6A93FD5B7ED012BC763B7919FEBA0EC4F944/",
-   "inscritos": 1838
+   "inscritos": 1839
   },
   "3031635013": {
    "titulo": "Neon Girl Retrowave",
@@ -263,7 +263,7 @@ window.AUTO = {
   "3031570425": {
    "titulo": "Sunset at beach - Retrowave | Chill Wave Sound",
    "arquivo": "https://images.steamusercontent.com/ugc/2013727032342206333/DACC41A325F3D9D8E0C5DA855F15B3387297DB02/",
-   "inscritos": 27824
+   "inscritos": 27825
   },
   "3028781220": {
    "titulo": "Starfield Exploring Planets - Clock",
