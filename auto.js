@@ -3,7 +3,7 @@ window.AUTO = {
   "3226114742": {
    "titulo": "Ghost - Call of Duty",
    "arquivo": "https://images.steamusercontent.com/ugc/2509143301625196105/6C8F3F71937CCB493A0D7A90012775AD008C5703/",
-   "inscritos": 92636
+   "inscritos": 92637
   },
   "3827106844": {
    "titulo": "Dragon Ball Gogeta Blue - Starry Sky",
@@ -13,7 +13,7 @@ window.AUTO = {
   "3485398969": {
    "titulo": "Sun portal aesthetic",
    "arquivo": "https://images.steamusercontent.com/ugc/9943803298564004466/7763DCCCC6723D56F2E4B229176CC1A51116EF35/",
-   "inscritos": 36205
+   "inscritos": 36206
   },
   "3481495704": {
    "titulo": "Hello World - Minimalist",
@@ -43,12 +43,12 @@ window.AUTO = {
   "3450061515": {
    "titulo": "Night gas station",
    "arquivo": "https://images.steamusercontent.com/ugc/38949527838583197/62B63E06AE75028E575D12C22B6DF8E508E2BE7E/",
-   "inscritos": 208
+   "inscritos": 209
   },
   "3434247972": {
    "titulo": "Jdm at Gas Station",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813293581081/E18D4536768806FA07F190EC8AA28E08C034F42B/",
-   "inscritos": 53639
+   "inscritos": 53640
   },
   "3431714819": {
    "titulo": "Travis Scott - Cactus Jack",
@@ -63,7 +63,7 @@ window.AUTO = {
   "3431641168": {
    "titulo": "Heartless",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813283803276/39FFF7F79F301A5076B048A9544B4B8A4ACAB46B/",
-   "inscritos": 13675
+   "inscritos": 13674
   },
   "3430494363": {
    "titulo": "Maokai Totemic",
@@ -108,7 +108,7 @@ window.AUTO = {
   "3429459700": {
    "titulo": "Anime Girl",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276539486478/D9853A7AB02743E168DCFAF4EAAA19609ED10B63/",
-   "inscritos": 135979
+   "inscritos": 135977
   },
   "3429391484": {
    "titulo": "Naruto Nike",
@@ -128,7 +128,7 @@ window.AUTO = {
   "3423917649": {
    "titulo": "Black Topographic",
    "arquivo": "https://images.steamusercontent.com/ugc/38945545054656098/6B92B5E212F47E6B002550D618BF5D2D9FFD669A/",
-   "inscritos": 1422
+   "inscritos": 1423
   },
   "3373234644": {
    "titulo": "Ekko at Zaun - Arcane/League of legends",
@@ -168,12 +168,12 @@ window.AUTO = {
   "3326063480": {
    "titulo": "Itachi - Sharingan",
    "arquivo": "https://images.steamusercontent.com/ugc/2386432895668388295/1CE7755068E2AD27628AF495B9601A428015C6E7/",
-   "inscritos": 809
+   "inscritos": 810
   },
   "3320318415": {
    "titulo": "Mangekyou Sharingan into Rinnegan - Naruto",
    "arquivo": "https://images.steamusercontent.com/ugc/2390935860965624320/A119D7CF4B1D349D25EB224B7AF20E6B5FACC5AC/",
-   "inscritos": 4601
+   "inscritos": 4603
   },
   "3320284444": {
    "titulo": "Shovel Knight Campfire - - Cozy",
@@ -193,7 +193,7 @@ window.AUTO = {
   "3257024148": {
    "titulo": "Pain - Rinnegan",
    "arquivo": "https://images.steamusercontent.com/ugc/2485503208843014788/65DABCFD7ADC655FC09D8AA107C979136AB45D0D/",
-   "inscritos": 64026
+   "inscritos": 64028
   },
   "3246186638": {
    "titulo": "Juice WRLD 999 - Car",
@@ -228,7 +228,7 @@ window.AUTO = {
   "3227167381": {
    "titulo": "Lucy on moon - Cyberpunk Edgerunners",
    "arquivo": "https://images.steamusercontent.com/ugc/2509143301632181620/3F4076E52C7CDB9455246933144AFC21C97D4E33/",
-   "inscritos": 1054
+   "inscritos": 1053
   },
   "3227008399": {
    "titulo": "Night Moon Anime Girl",
@@ -263,7 +263,7 @@ window.AUTO = {
   "3031570425": {
    "titulo": "Sunset at beach - Retrowave | Chill Wave Sound",
    "arquivo": "https://images.steamusercontent.com/ugc/2013727032342206333/DACC41A325F3D9D8E0C5DA855F15B3387297DB02/",
-   "inscritos": 27820
+   "inscritos": 27821
   },
   "3028781220": {
    "titulo": "Starfield Exploring Planets - Clock",
@@ -293,7 +293,7 @@ window.AUTO = {
   "3019953777": {
    "titulo": "Lucy Cyberpunk - | Rain | Cozy | Chill Rain Sound | Clock",
    "arquivo": "https://images.steamusercontent.com/ugc/2013725870353422979/70D6B6717FA7EBB65135458E36265EDF68F19FDB/",
-   "inscritos": 35751
+   "inscritos": 35754
   },
   "3019847273": {
    "titulo": "Soul Fighter Pyke - League of Legends",
