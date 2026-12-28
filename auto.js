@@ -3,7 +3,7 @@ window.AUTO = {
   "3226114742": {
    "titulo": "Ghost - Call of Duty",
    "arquivo": "https://images.steamusercontent.com/ugc/2509143301625196105/6C8F3F71937CCB493A0D7A90012775AD008C5703/",
-   "inscritos": 92634
+   "inscritos": 92633
   },
   "3827106844": {
    "titulo": "Dragon Ball Gogeta Blue - Starry Sky",
@@ -13,7 +13,7 @@ window.AUTO = {
   "3485398969": {
    "titulo": "Sun portal aesthetic",
    "arquivo": "https://images.steamusercontent.com/ugc/9943803298564004466/7763DCCCC6723D56F2E4B229176CC1A51116EF35/",
-   "inscritos": 36200
+   "inscritos": 36201
   },
   "3481495704": {
    "titulo": "Hello World - Minimalist",
@@ -48,7 +48,7 @@ window.AUTO = {
   "3434247972": {
    "titulo": "Jdm at Gas Station",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813293581081/E18D4536768806FA07F190EC8AA28E08C034F42B/",
-   "inscritos": 53633
+   "inscritos": 53635
   },
   "3431714819": {
    "titulo": "Travis Scott - Cactus Jack",
@@ -63,7 +63,7 @@ window.AUTO = {
   "3431641168": {
    "titulo": "Heartless",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813283803276/39FFF7F79F301A5076B048A9544B4B8A4ACAB46B/",
-   "inscritos": 13676
+   "inscritos": 13675
   },
   "3430494363": {
    "titulo": "Maokai Totemic",
@@ -73,12 +73,12 @@ window.AUTO = {
   "3430416096": {
    "titulo": "Malphite Shamrock / Malph WhatsApp - League of Legends",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813279263499/0FA3D1A96674B05B9A0D95C21ED3D94FD919915F/",
-   "inscritos": 3219
+   "inscritos": 3218
   },
   "3429932391": {
    "titulo": "Spider man NK",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276541365677/6CF28E6FBE4817A760135E6B38FD3FFD4CEF7F1B/",
-   "inscritos": 692
+   "inscritos": 691
   },
   "3429906678": {
    "titulo": "Uzumaki Naruto うずまきナルト",
@@ -108,7 +108,7 @@ window.AUTO = {
   "3429459700": {
    "titulo": "Anime Girl",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276539486478/D9853A7AB02743E168DCFAF4EAAA19609ED10B63/",
-   "inscritos": 135972
+   "inscritos": 135976
   },
   "3429391484": {
    "titulo": "Naruto Nike",
@@ -128,7 +128,7 @@ window.AUTO = {
   "3423917649": {
    "titulo": "Black Topographic",
    "arquivo": "https://images.steamusercontent.com/ugc/38945545054656098/6B92B5E212F47E6B002550D618BF5D2D9FFD669A/",
-   "inscritos": 1421
+   "inscritos": 1422
   },
   "3373234644": {
    "titulo": "Ekko at Zaun - Arcane/League of legends",
@@ -193,7 +193,7 @@ window.AUTO = {
   "3257024148": {
    "titulo": "Pain - Rinnegan",
    "arquivo": "https://images.steamusercontent.com/ugc/2485503208843014788/65DABCFD7ADC655FC09D8AA107C979136AB45D0D/",
-   "inscritos": 64016
+   "inscritos": 64018
   },
   "3246186638": {
    "titulo": "Juice WRLD 999 - Car",
@@ -263,7 +263,7 @@ window.AUTO = {
   "3031570425": {
    "titulo": "Sunset at beach - Retrowave | Chill Wave Sound",
    "arquivo": "https://images.steamusercontent.com/ugc/2013727032342206333/DACC41A325F3D9D8E0C5DA855F15B3387297DB02/",
-   "inscritos": 27814
+   "inscritos": 27815
   },
   "3028781220": {
    "titulo": "Starfield Exploring Planets - Clock",
@@ -293,7 +293,7 @@ window.AUTO = {
   "3019953777": {
    "titulo": "Lucy Cyberpunk - | Rain | Cozy | Chill Rain Sound | Clock",
    "arquivo": "https://images.steamusercontent.com/ugc/2013725870353422979/70D6B6717FA7EBB65135458E36265EDF68F19FDB/",
-   "inscritos": 35749
+   "inscritos": 35751
   },
   "3019847273": {
    "titulo": "Soul Fighter Pyke - League of Legends",
