@@ -13,7 +13,7 @@ window.AUTO = {
   "3485398969": {
    "titulo": "Sun portal aesthetic",
    "arquivo": "https://images.steamusercontent.com/ugc/9943803298564004466/7763DCCCC6723D56F2E4B229176CC1A51116EF35/",
-   "inscritos": 36231
+   "inscritos": 36230
   },
   "3481495704": {
    "titulo": "Hello World - Minimalist",
@@ -38,7 +38,7 @@ window.AUTO = {
   "3477149311": {
    "titulo": "Anime Girl Summer Serenity",
    "arquivo": "https://images.steamusercontent.com/ugc/16804912935826713468/572B515D0BBD53D31FAAA15E8BC4C66CA5AF4D27/",
-   "inscritos": 5267
+   "inscritos": 5266
   },
   "3450061515": {
    "titulo": "Night gas station",
@@ -58,7 +58,7 @@ window.AUTO = {
   "3431686902": {
    "titulo": "Graduation - Kanye West",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813283945708/B4D5234AA5FE5B34C53986AF5790FFEF433DBD9C/",
-   "inscritos": 6019
+   "inscritos": 6022
   },
   "3431641168": {
    "titulo": "Heartless",
@@ -83,7 +83,7 @@ window.AUTO = {
   "3429906678": {
    "titulo": "Uzumaki Naruto うずまきナルト",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276541276508/ECFD896F230DB3C9189D1F8A79302B9300BD3668/",
-   "inscritos": 956
+   "inscritos": 957
   },
   "3429846597": {
    "titulo": "Sasuke Uchiha",
@@ -108,7 +108,7 @@ window.AUTO = {
   "3429459700": {
    "titulo": "Anime Girl",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276539486478/D9853A7AB02743E168DCFAF4EAAA19609ED10B63/",
-   "inscritos": 135989
+   "inscritos": 135988
   },
   "3429391484": {
    "titulo": "Naruto Nike",
@@ -118,7 +118,7 @@ window.AUTO = {
   "3429356011": {
    "titulo": "Kakashi manga",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276539105947/51BC01CED46AC12AEE02AC5039875E285DE8B7CB/",
-   "inscritos": 2372
+   "inscritos": 2373
   },
   "3424232879": {
    "titulo": "Topographic Effect",
@@ -153,7 +153,7 @@ window.AUTO = {
   "3363564780": {
    "titulo": "Nissan Skyline R34 GT-R",
    "arquivo": "https://images.steamusercontent.com/ugc/38937300299721280/1A497B157C809E2E10D4F4C5CFAF27F8249EAF3D/",
-   "inscritos": 1306
+   "inscritos": 1307
   },
   "3363539437": {
    "titulo": "Sukuna Jujutsu",
@@ -173,7 +173,7 @@ window.AUTO = {
   "3320318415": {
    "titulo": "Mangekyou Sharingan into Rinnegan - Naruto",
    "arquivo": "https://images.steamusercontent.com/ugc/2390935860965624320/A119D7CF4B1D349D25EB224B7AF20E6B5FACC5AC/",
-   "inscritos": 4612
+   "inscritos": 4613
   },
   "3320284444": {
    "titulo": "Shovel Knight Campfire - - Cozy",
@@ -193,7 +193,7 @@ window.AUTO = {
   "3257024148": {
    "titulo": "Pain - Rinnegan",
    "arquivo": "https://images.steamusercontent.com/ugc/2485503208843014788/65DABCFD7ADC655FC09D8AA107C979136AB45D0D/",
-   "inscritos": 64086
+   "inscritos": 64089
   },
   "3246186638": {
    "titulo": "Juice WRLD 999 - Car",
@@ -248,7 +248,7 @@ window.AUTO = {
   "3226206024": {
    "titulo": "Night at Stardew Valley",
    "arquivo": "https://images.steamusercontent.com/ugc/2509143301625798069/BCF8C3552C87B83963251B96791737386910A15E/",
-   "inscritos": 1074
+   "inscritos": 1075
   },
   "3175665995": {
    "titulo": "Kame House / Kid Goku - Clock",
@@ -263,12 +263,12 @@ window.AUTO = {
   "3031570425": {
    "titulo": "Sunset at beach - Retrowave | Chill Wave Sound",
    "arquivo": "https://images.steamusercontent.com/ugc/2013727032342206333/DACC41A325F3D9D8E0C5DA855F15B3387297DB02/",
-   "inscritos": 27828
+   "inscritos": 27827
   },
   "3028781220": {
    "titulo": "Starfield Exploring Planets - Clock",
    "arquivo": "https://images.steamusercontent.com/ugc/2013726588044051986/A7369CC73872D6843D38BE66CEC628284618EE35/",
-   "inscritos": 45370
+   "inscritos": 45369
   },
   "3028310305": {
    "titulo": "Into the Starfield - |Audio Visualizer",
@@ -293,7 +293,7 @@ window.AUTO = {
   "3019953777": {
    "titulo": "Lucy Cyberpunk - | Rain | Cozy | Chill Rain Sound | Clock",
    "arquivo": "https://images.steamusercontent.com/ugc/2013725870353422979/70D6B6717FA7EBB65135458E36265EDF68F19FDB/",
-   "inscritos": 35757
+   "inscritos": 35755
   },
   "3019847273": {
    "titulo": "Soul Fighter Pyke - League of Legends",
