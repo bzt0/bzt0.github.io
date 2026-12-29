@@ -3,7 +3,7 @@ window.AUTO = {
   "3226114742": {
    "titulo": "Ghost - Call of Duty",
    "arquivo": "https://images.steamusercontent.com/ugc/2509143301625196105/6C8F3F71937CCB493A0D7A90012775AD008C5703/",
-   "inscritos": 92651
+   "inscritos": 92653
   },
   "3827106844": {
    "titulo": "Dragon Ball Gogeta Blue - Starry Sky",
@@ -13,7 +13,7 @@ window.AUTO = {
   "3485398969": {
    "titulo": "Sun portal aesthetic",
    "arquivo": "https://images.steamusercontent.com/ugc/9943803298564004466/7763DCCCC6723D56F2E4B229176CC1A51116EF35/",
-   "inscritos": 36248
+   "inscritos": 36252
   },
   "3481495704": {
    "titulo": "Hello World - Minimalist",
@@ -23,7 +23,7 @@ window.AUTO = {
   "3481460798": {
    "titulo": "Minecraft cozy rain",
    "arquivo": "https://images.steamusercontent.com/ugc/13083784328659505209/D119957F4234A13BBA1584463B74B22D3DEFA75D/",
-   "inscritos": 547
+   "inscritos": 546
   },
   "3481428804": {
    "titulo": "Moonlit Silence",
@@ -38,7 +38,7 @@ window.AUTO = {
   "3477149311": {
    "titulo": "Anime Girl Summer Serenity",
    "arquivo": "https://images.steamusercontent.com/ugc/16804912935826713468/572B515D0BBD53D31FAAA15E8BC4C66CA5AF4D27/",
-   "inscritos": 5264
+   "inscritos": 5265
   },
   "3450061515": {
    "titulo": "Night gas station",
@@ -63,7 +63,7 @@ window.AUTO = {
   "3431641168": {
    "titulo": "Heartless",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813283803276/39FFF7F79F301A5076B048A9544B4B8A4ACAB46B/",
-   "inscritos": 13675
+   "inscritos": 13676
   },
   "3430494363": {
    "titulo": "Maokai Totemic",
@@ -78,7 +78,7 @@ window.AUTO = {
   "3429932391": {
    "titulo": "Spider man NK",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276541365677/6CF28E6FBE4817A760135E6B38FD3FFD4CEF7F1B/",
-   "inscritos": 691
+   "inscritos": 692
   },
   "3429906678": {
    "titulo": "Uzumaki Naruto うずまきナルト",
@@ -88,7 +88,7 @@ window.AUTO = {
   "3429846597": {
    "titulo": "Sasuke Uchiha",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276541053826/DEE698BD1D3D214BBDCAB1DAC8EF8C85CD18ADCB/",
-   "inscritos": 3293
+   "inscritos": 3294
   },
   "3429832628": {
    "titulo": "Azir - The Emperor",
@@ -108,7 +108,7 @@ window.AUTO = {
   "3429459700": {
    "titulo": "Anime Girl",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276539486478/D9853A7AB02743E168DCFAF4EAAA19609ED10B63/",
-   "inscritos": 135996
+   "inscritos": 135995
   },
   "3429391484": {
    "titulo": "Naruto Nike",
@@ -193,7 +193,7 @@ window.AUTO = {
   "3257024148": {
    "titulo": "Pain - Rinnegan",
    "arquivo": "https://images.steamusercontent.com/ugc/2485503208843014788/65DABCFD7ADC655FC09D8AA107C979136AB45D0D/",
-   "inscritos": 64114
+   "inscritos": 64118
   },
   "3246186638": {
    "titulo": "Juice WRLD 999 - Car",
