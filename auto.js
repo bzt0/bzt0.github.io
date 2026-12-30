@@ -3,17 +3,17 @@ window.AUTO = {
   "3226114742": {
    "titulo": "Ghost - Call of Duty",
    "arquivo": "https://images.steamusercontent.com/ugc/2509143301625196105/6C8F3F71937CCB493A0D7A90012775AD008C5703/",
-   "inscritos": 92653
+   "inscritos": 92656
   },
   "3827106844": {
    "titulo": "Dragon Ball Gogeta Blue - Starry Sky",
    "arquivo": "https://images.steamusercontent.com/ugc/10423902904831877324/C6D22531106F509C76CF10D3F5867AAFDD75D9E2/",
-   "inscritos": 139
+   "inscritos": 141
   },
   "3485398969": {
    "titulo": "Sun portal aesthetic",
    "arquivo": "https://images.steamusercontent.com/ugc/9943803298564004466/7763DCCCC6723D56F2E4B229176CC1A51116EF35/",
-   "inscritos": 36252
+   "inscritos": 36254
   },
   "3481495704": {
    "titulo": "Hello World - Minimalist",
@@ -48,22 +48,22 @@ window.AUTO = {
   "3434247972": {
    "titulo": "Jdm at Gas Station",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813293581081/E18D4536768806FA07F190EC8AA28E08C034F42B/",
-   "inscritos": 53679
+   "inscritos": 53686
   },
   "3431714819": {
    "titulo": "Travis Scott - Cactus Jack",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813284039371/8AD24F051F39602E48F5ED6D880972A1CCA2FC47/",
-   "inscritos": 681
+   "inscritos": 680
   },
   "3431686902": {
    "titulo": "Graduation - Kanye West",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813283945708/B4D5234AA5FE5B34C53986AF5790FFEF433DBD9C/",
-   "inscritos": 6038
+   "inscritos": 6040
   },
   "3431641168": {
    "titulo": "Heartless",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813283803276/39FFF7F79F301A5076B048A9544B4B8A4ACAB46B/",
-   "inscritos": 13676
+   "inscritos": 13677
   },
   "3430494363": {
    "titulo": "Maokai Totemic",
@@ -153,7 +153,7 @@ window.AUTO = {
   "3363564780": {
    "titulo": "Nissan Skyline R34 GT-R",
    "arquivo": "https://images.steamusercontent.com/ugc/38937300299721280/1A497B157C809E2E10D4F4C5CFAF27F8249EAF3D/",
-   "inscritos": 1308
+   "inscritos": 1307
   },
   "3363539437": {
    "titulo": "Sukuna Jujutsu",
@@ -193,7 +193,7 @@ window.AUTO = {
   "3257024148": {
    "titulo": "Pain - Rinnegan",
    "arquivo": "https://images.steamusercontent.com/ugc/2485503208843014788/65DABCFD7ADC655FC09D8AA107C979136AB45D0D/",
-   "inscritos": 64118
+   "inscritos": 64124
   },
   "3246186638": {
    "titulo": "Juice WRLD 999 - Car",
@@ -208,7 +208,7 @@ window.AUTO = {
   "3232933731": {
    "titulo": "Yasuo in Ionia - League of Legends",
    "arquivo": "https://images.steamusercontent.com/ugc/2501262712384669867/AD12E81CFD7B735890D5CC7BD0B532E9FEF9118A/",
-   "inscritos": 1356
+   "inscritos": 1357
   },
   "3232845365": {
    "titulo": "ＢＡＲＴ ＯＮ ＴＨＥ ＲＯＡＤ",
@@ -263,12 +263,12 @@ window.AUTO = {
   "3031570425": {
    "titulo": "Sunset at beach - Retrowave | Chill Wave Sound",
    "arquivo": "https://images.steamusercontent.com/ugc/2013727032342206333/DACC41A325F3D9D8E0C5DA855F15B3387297DB02/",
-   "inscritos": 27830
+   "inscritos": 27831
   },
   "3028781220": {
    "titulo": "Starfield Exploring Planets - Clock",
    "arquivo": "https://images.steamusercontent.com/ugc/2013726588044051986/A7369CC73872D6843D38BE66CEC628284618EE35/",
-   "inscritos": 45368
+   "inscritos": 45369
   },
   "3028310305": {
    "titulo": "Into the Starfield - |Audio Visualizer",
@@ -306,7 +306,7 @@ window.AUTO = {
    "inscritos": 851
   }
  },
- "data": "December 29, 2026",
+ "data": "December 30, 2026",
  "arquivos": [
   {
    "titulo": "Deagle Efficiency",
