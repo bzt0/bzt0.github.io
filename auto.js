@@ -3,7 +3,7 @@ window.AUTO = {
   "3226114742": {
    "titulo": "Ghost - Call of Duty",
    "arquivo": "https://images.steamusercontent.com/ugc/2509143301625196105/6C8F3F71937CCB493A0D7A90012775AD008C5703/",
-   "inscritos": 92665
+   "inscritos": 92667
   },
   "3827106844": {
    "titulo": "Dragon Ball Gogeta Blue - Starry Sky",
@@ -48,7 +48,7 @@ window.AUTO = {
   "3434247972": {
    "titulo": "Jdm at Gas Station",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813293581081/E18D4536768806FA07F190EC8AA28E08C034F42B/",
-   "inscritos": 53689
+   "inscritos": 53690
   },
   "3431714819": {
    "titulo": "Travis Scott - Cactus Jack",
@@ -58,7 +58,7 @@ window.AUTO = {
   "3431686902": {
    "titulo": "Graduation - Kanye West",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813283945708/B4D5234AA5FE5B34C53986AF5790FFEF433DBD9C/",
-   "inscritos": 6051
+   "inscritos": 6052
   },
   "3431641168": {
    "titulo": "Heartless",
@@ -83,7 +83,7 @@ window.AUTO = {
   "3429906678": {
    "titulo": "Uzumaki Naruto うずまきナルト",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276541276508/ECFD896F230DB3C9189D1F8A79302B9300BD3668/",
-   "inscritos": 956
+   "inscritos": 957
   },
   "3429846597": {
    "titulo": "Sasuke Uchiha",
@@ -108,7 +108,7 @@ window.AUTO = {
   "3429459700": {
    "titulo": "Anime Girl",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276539486478/D9853A7AB02743E168DCFAF4EAAA19609ED10B63/",
-   "inscritos": 135995
+   "inscritos": 136000
   },
   "3429391484": {
    "titulo": "Naruto Nike",
@@ -118,7 +118,7 @@ window.AUTO = {
   "3429356011": {
    "titulo": "Kakashi manga",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276539105947/51BC01CED46AC12AEE02AC5039875E285DE8B7CB/",
-   "inscritos": 2379
+   "inscritos": 2381
   },
   "3424232879": {
    "titulo": "Topographic Effect",
@@ -238,7 +238,7 @@ window.AUTO = {
   "3226926022": {
    "titulo": "Ahri - League of Legends",
    "arquivo": "https://images.steamusercontent.com/ugc/2509143301630552009/12DB89869386E1256F84AC891DA86C3B273982EC/",
-   "inscritos": 1569
+   "inscritos": 1570
   },
   "3226342952": {
    "titulo": "Yasuo at Sunrise - League of Legends",
@@ -268,7 +268,7 @@ window.AUTO = {
   "3028781220": {
    "titulo": "Starfield Exploring Planets - Clock",
    "arquivo": "https://images.steamusercontent.com/ugc/2013726588044051986/A7369CC73872D6843D38BE66CEC628284618EE35/",
-   "inscritos": 45368
+   "inscritos": 45367
   },
   "3028310305": {
    "titulo": "Into the Starfield - |Audio Visualizer",
