@@ -3,7 +3,7 @@ window.AUTO = {
   "3226114742": {
    "titulo": "Ghost - Call of Duty",
    "arquivo": "https://images.steamusercontent.com/ugc/2509143301625196105/6C8F3F71937CCB493A0D7A90012775AD008C5703/",
-   "inscritos": 92689
+   "inscritos": 92691
   },
   "3827106844": {
    "titulo": "Dragon Ball Gogeta Blue - Starry Sky",
@@ -13,7 +13,7 @@ window.AUTO = {
   "3485398969": {
    "titulo": "Sun portal aesthetic",
    "arquivo": "https://images.steamusercontent.com/ugc/9943803298564004466/7763DCCCC6723D56F2E4B229176CC1A51116EF35/",
-   "inscritos": 36301
+   "inscritos": 36302
   },
   "3481495704": {
    "titulo": "Hello World - Minimalist",
@@ -48,7 +48,7 @@ window.AUTO = {
   "3434247972": {
    "titulo": "Jdm at Gas Station",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813293581081/E18D4536768806FA07F190EC8AA28E08C034F42B/",
-   "inscritos": 53725
+   "inscritos": 53726
   },
   "3431714819": {
    "titulo": "Travis Scott - Cactus Jack",
@@ -58,7 +58,7 @@ window.AUTO = {
   "3431686902": {
    "titulo": "Graduation - Kanye West",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813283945708/B4D5234AA5FE5B34C53986AF5790FFEF433DBD9C/",
-   "inscritos": 6071
+   "inscritos": 6070
   },
   "3431641168": {
    "titulo": "Heartless",
@@ -153,7 +153,7 @@ window.AUTO = {
   "3363564780": {
    "titulo": "Nissan Skyline R34 GT-R",
    "arquivo": "https://images.steamusercontent.com/ugc/38937300299721280/1A497B157C809E2E10D4F4C5CFAF27F8249EAF3D/",
-   "inscritos": 1309
+   "inscritos": 1310
   },
   "3363539437": {
    "titulo": "Sukuna Jujutsu",
@@ -193,7 +193,7 @@ window.AUTO = {
   "3257024148": {
    "titulo": "Pain - Rinnegan",
    "arquivo": "https://images.steamusercontent.com/ugc/2485503208843014788/65DABCFD7ADC655FC09D8AA107C979136AB45D0D/",
-   "inscritos": 64211
+   "inscritos": 64215
   },
   "3246186638": {
    "titulo": "Juice WRLD 999 - Car",
@@ -208,7 +208,7 @@ window.AUTO = {
   "3232933731": {
    "titulo": "Yasuo in Ionia - League of Legends",
    "arquivo": "https://images.steamusercontent.com/ugc/2501262712384669867/AD12E81CFD7B735890D5CC7BD0B532E9FEF9118A/",
-   "inscritos": 1356
+   "inscritos": 1357
   },
   "3232845365": {
    "titulo": "ＢＡＲＴ ＯＮ ＴＨＥ ＲＯＡＤ",
@@ -268,7 +268,7 @@ window.AUTO = {
   "3028781220": {
    "titulo": "Starfield Exploring Planets - Clock",
    "arquivo": "https://images.steamusercontent.com/ugc/2013726588044051986/A7369CC73872D6843D38BE66CEC628284618EE35/",
-   "inscritos": 45364
+   "inscritos": 45365
   },
   "3028310305": {
    "titulo": "Into the Starfield - |Audio Visualizer",
@@ -293,7 +293,7 @@ window.AUTO = {
   "3019953777": {
    "titulo": "Lucy Cyberpunk - | Rain | Cozy | Chill Rain Sound | Clock",
    "arquivo": "https://images.steamusercontent.com/ugc/2013725870353422979/70D6B6717FA7EBB65135458E36265EDF68F19FDB/",
-   "inscritos": 35771
+   "inscritos": 35770
   },
   "3019847273": {
    "titulo": "Soul Fighter Pyke - League of Legends",
