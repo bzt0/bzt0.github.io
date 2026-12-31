@@ -3,17 +3,17 @@ window.AUTO = {
   "3226114742": {
    "titulo": "Ghost - Call of Duty",
    "arquivo": "https://images.steamusercontent.com/ugc/2509143301625196105/6C8F3F71937CCB493A0D7A90012775AD008C5703/",
-   "inscritos": 92680
+   "inscritos": 92679
   },
   "3827106844": {
    "titulo": "Dragon Ball Gogeta Blue - Starry Sky",
    "arquivo": "https://images.steamusercontent.com/ugc/10423902904831877324/C6D22531106F509C76CF10D3F5867AAFDD75D9E2/",
-   "inscritos": 143
+   "inscritos": 144
   },
   "3485398969": {
    "titulo": "Sun portal aesthetic",
    "arquivo": "https://images.steamusercontent.com/ugc/9943803298564004466/7763DCCCC6723D56F2E4B229176CC1A51116EF35/",
-   "inscritos": 36299
+   "inscritos": 36300
   },
   "3481495704": {
    "titulo": "Hello World - Minimalist",
@@ -48,7 +48,7 @@ window.AUTO = {
   "3434247972": {
    "titulo": "Jdm at Gas Station",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813293581081/E18D4536768806FA07F190EC8AA28E08C034F42B/",
-   "inscritos": 53721
+   "inscritos": 53723
   },
   "3431714819": {
    "titulo": "Travis Scott - Cactus Jack",
@@ -58,7 +58,7 @@ window.AUTO = {
   "3431686902": {
    "titulo": "Graduation - Kanye West",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813283945708/B4D5234AA5FE5B34C53986AF5790FFEF433DBD9C/",
-   "inscritos": 6066
+   "inscritos": 6068
   },
   "3431641168": {
    "titulo": "Heartless",
@@ -108,7 +108,7 @@ window.AUTO = {
   "3429459700": {
    "titulo": "Anime Girl",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276539486478/D9853A7AB02743E168DCFAF4EAAA19609ED10B63/",
-   "inscritos": 136018
+   "inscritos": 136020
   },
   "3429391484": {
    "titulo": "Naruto Nike",
@@ -173,7 +173,7 @@ window.AUTO = {
   "3320318415": {
    "titulo": "Mangekyou Sharingan into Rinnegan - Naruto",
    "arquivo": "https://images.steamusercontent.com/ugc/2390935860965624320/A119D7CF4B1D349D25EB224B7AF20E6B5FACC5AC/",
-   "inscritos": 4633
+   "inscritos": 4634
   },
   "3320284444": {
    "titulo": "Shovel Knight Campfire - - Cozy",
@@ -263,17 +263,17 @@ window.AUTO = {
   "3031570425": {
    "titulo": "Sunset at beach - Retrowave | Chill Wave Sound",
    "arquivo": "https://images.steamusercontent.com/ugc/2013727032342206333/DACC41A325F3D9D8E0C5DA855F15B3387297DB02/",
-   "inscritos": 27845
+   "inscritos": 27846
   },
   "3028781220": {
    "titulo": "Starfield Exploring Planets - Clock",
    "arquivo": "https://images.steamusercontent.com/ugc/2013726588044051986/A7369CC73872D6843D38BE66CEC628284618EE35/",
-   "inscritos": 45365
+   "inscritos": 45364
   },
   "3028310305": {
    "titulo": "Into the Starfield - |Audio Visualizer",
    "arquivo": "https://images.steamusercontent.com/ugc/2013726414444583998/2F954F2E6DFA9E7B36DD60816F2694137AA130EC/",
-   "inscritos": 4317
+   "inscritos": 4318
   },
   "3025154861": {
    "titulo": "Minecraft Cozy House by Lake | Lake Sound |Clock | Customizable",
