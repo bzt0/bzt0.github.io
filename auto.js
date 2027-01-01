@@ -3,7 +3,7 @@ window.AUTO = {
   "3226114742": {
    "titulo": "Ghost - Call of Duty",
    "arquivo": "https://images.steamusercontent.com/ugc/2509143301625196105/6C8F3F71937CCB493A0D7A90012775AD008C5703/",
-   "inscritos": 92710
+   "inscritos": 92712
   },
   "3827106844": {
    "titulo": "Dragon Ball Gogeta Blue - Starry Sky",
@@ -48,7 +48,7 @@ window.AUTO = {
   "3434247972": {
    "titulo": "Jdm at Gas Station",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813293581081/E18D4536768806FA07F190EC8AA28E08C034F42B/",
-   "inscritos": 53738
+   "inscritos": 53739
   },
   "3431714819": {
    "titulo": "Travis Scott - Cactus Jack",
@@ -58,12 +58,12 @@ window.AUTO = {
   "3431686902": {
    "titulo": "Graduation - Kanye West",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813283945708/B4D5234AA5FE5B34C53986AF5790FFEF433DBD9C/",
-   "inscritos": 6078
+   "inscritos": 6079
   },
   "3431641168": {
    "titulo": "Heartless",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813283803276/39FFF7F79F301A5076B048A9544B4B8A4ACAB46B/",
-   "inscritos": 13682
+   "inscritos": 13681
   },
   "3430494363": {
    "titulo": "Maokai Totemic",
@@ -108,7 +108,7 @@ window.AUTO = {
   "3429459700": {
    "titulo": "Anime Girl",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276539486478/D9853A7AB02743E168DCFAF4EAAA19609ED10B63/",
-   "inscritos": 136025
+   "inscritos": 136024
   },
   "3429391484": {
    "titulo": "Naruto Nike",
@@ -128,7 +128,7 @@ window.AUTO = {
   "3423917649": {
    "titulo": "Black Topographic",
    "arquivo": "https://images.steamusercontent.com/ugc/38945545054656098/6B92B5E212F47E6B002550D618BF5D2D9FFD669A/",
-   "inscritos": 1433
+   "inscritos": 1432
   },
   "3373234644": {
    "titulo": "Ekko at Zaun - Arcane/League of legends",
@@ -168,7 +168,7 @@ window.AUTO = {
   "3326063480": {
    "titulo": "Itachi - Sharingan",
    "arquivo": "https://images.steamusercontent.com/ugc/2386432895668388295/1CE7755068E2AD27628AF495B9601A428015C6E7/",
-   "inscritos": 814
+   "inscritos": 813
   },
   "3320318415": {
    "titulo": "Mangekyou Sharingan into Rinnegan - Naruto",
@@ -293,7 +293,7 @@ window.AUTO = {
   "3019953777": {
    "titulo": "Lucy Cyberpunk - | Rain | Cozy | Chill Rain Sound | Clock",
    "arquivo": "https://images.steamusercontent.com/ugc/2013725870353422979/70D6B6717FA7EBB65135458E36265EDF68F19FDB/",
-   "inscritos": 35771
+   "inscritos": 35772
   },
   "3019847273": {
    "titulo": "Soul Fighter Pyke - League of Legends",
