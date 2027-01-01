@@ -13,7 +13,7 @@ window.AUTO = {
   "3485398969": {
    "titulo": "Sun portal aesthetic",
    "arquivo": "https://images.steamusercontent.com/ugc/9943803298564004466/7763DCCCC6723D56F2E4B229176CC1A51116EF35/",
-   "inscritos": 36326
+   "inscritos": 36330
   },
   "3481495704": {
    "titulo": "Hello World - Minimalist",
@@ -78,7 +78,7 @@ window.AUTO = {
   "3429932391": {
    "titulo": "Spider man NK",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276541365677/6CF28E6FBE4817A760135E6B38FD3FFD4CEF7F1B/",
-   "inscritos": 693
+   "inscritos": 694
   },
   "3429906678": {
    "titulo": "Uzumaki Naruto うずまきナルト",
@@ -118,7 +118,7 @@ window.AUTO = {
   "3429356011": {
    "titulo": "Kakashi manga",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276539105947/51BC01CED46AC12AEE02AC5039875E285DE8B7CB/",
-   "inscritos": 2388
+   "inscritos": 2389
   },
   "3424232879": {
    "titulo": "Topographic Effect",
@@ -143,7 +143,7 @@ window.AUTO = {
   "3372973683": {
    "titulo": "Jinx - Arcane / League of legends",
    "arquivo": "https://images.steamusercontent.com/ugc/38939203299978259/79784376A30512DA4D1CFF31DFE7C58AE69EB349/",
-   "inscritos": 685
+   "inscritos": 686
   },
   "3372963823": {
    "titulo": "Jayce - Arcane/League of Legends",
@@ -168,7 +168,7 @@ window.AUTO = {
   "3326063480": {
    "titulo": "Itachi - Sharingan",
    "arquivo": "https://images.steamusercontent.com/ugc/2386432895668388295/1CE7755068E2AD27628AF495B9601A428015C6E7/",
-   "inscritos": 815
+   "inscritos": 814
   },
   "3320318415": {
    "titulo": "Mangekyou Sharingan into Rinnegan - Naruto",
@@ -193,7 +193,7 @@ window.AUTO = {
   "3257024148": {
    "titulo": "Pain - Rinnegan",
    "arquivo": "https://images.steamusercontent.com/ugc/2485503208843014788/65DABCFD7ADC655FC09D8AA107C979136AB45D0D/",
-   "inscritos": 64251
+   "inscritos": 64254
   },
   "3246186638": {
    "titulo": "Juice WRLD 999 - Car",
@@ -298,7 +298,7 @@ window.AUTO = {
   "3019847273": {
    "titulo": "Soul Fighter Pyke - League of Legends",
    "arquivo": "https://images.steamusercontent.com/ugc/2013724600514580132/DB397E63439CE151F385255C5A5222C649E42BC1/",
-   "inscritos": 1376
+   "inscritos": 1375
   },
   "3016694636": {
    "titulo": "Soul Fighter Shaco - League of Lengends",
