@@ -3,7 +3,7 @@ window.AUTO = {
   "3226114742": {
    "titulo": "Ghost - Call of Duty",
    "arquivo": "https://images.steamusercontent.com/ugc/2509143301625196105/6C8F3F71937CCB493A0D7A90012775AD008C5703/",
-   "inscritos": 92692
+   "inscritos": 92693
   },
   "3827106844": {
    "titulo": "Dragon Ball Gogeta Blue - Starry Sky",
@@ -13,7 +13,7 @@ window.AUTO = {
   "3485398969": {
    "titulo": "Sun portal aesthetic",
    "arquivo": "https://images.steamusercontent.com/ugc/9943803298564004466/7763DCCCC6723D56F2E4B229176CC1A51116EF35/",
-   "inscritos": 36305
+   "inscritos": 36309
   },
   "3481495704": {
    "titulo": "Hello World - Minimalist",
@@ -53,7 +53,7 @@ window.AUTO = {
   "3431714819": {
    "titulo": "Travis Scott - Cactus Jack",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813284039371/8AD24F051F39602E48F5ED6D880972A1CCA2FC47/",
-   "inscritos": 682
+   "inscritos": 683
   },
   "3431686902": {
    "titulo": "Graduation - Kanye West",
@@ -63,7 +63,7 @@ window.AUTO = {
   "3431641168": {
    "titulo": "Heartless",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813283803276/39FFF7F79F301A5076B048A9544B4B8A4ACAB46B/",
-   "inscritos": 13679
+   "inscritos": 13680
   },
   "3430494363": {
    "titulo": "Maokai Totemic",
@@ -83,12 +83,12 @@ window.AUTO = {
   "3429906678": {
    "titulo": "Uzumaki Naruto うずまきナルト",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276541276508/ECFD896F230DB3C9189D1F8A79302B9300BD3668/",
-   "inscritos": 957
+   "inscritos": 958
   },
   "3429846597": {
    "titulo": "Sasuke Uchiha",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276541053826/DEE698BD1D3D214BBDCAB1DAC8EF8C85CD18ADCB/",
-   "inscritos": 3299
+   "inscritos": 3300
   },
   "3429832628": {
    "titulo": "Azir - The Emperor",
@@ -108,7 +108,7 @@ window.AUTO = {
   "3429459700": {
    "titulo": "Anime Girl",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276539486478/D9853A7AB02743E168DCFAF4EAAA19609ED10B63/",
-   "inscritos": 136028
+   "inscritos": 136026
   },
   "3429391484": {
    "titulo": "Naruto Nike",
@@ -153,7 +153,7 @@ window.AUTO = {
   "3363564780": {
    "titulo": "Nissan Skyline R34 GT-R",
    "arquivo": "https://images.steamusercontent.com/ugc/38937300299721280/1A497B157C809E2E10D4F4C5CFAF27F8249EAF3D/",
-   "inscritos": 1310
+   "inscritos": 1311
   },
   "3363539437": {
    "titulo": "Sukuna Jujutsu",
@@ -163,7 +163,7 @@ window.AUTO = {
   "3363511881": {
    "titulo": "Itachi Uchiha Wallpaper",
    "arquivo": "https://images.steamusercontent.com/ugc/38937300299567856/35633E70F4F282E4BDAB32343E535205BBBF9ABB/",
-   "inscritos": 1328
+   "inscritos": 1329
   },
   "3326063480": {
    "titulo": "Itachi - Sharingan",
@@ -173,7 +173,7 @@ window.AUTO = {
   "3320318415": {
    "titulo": "Mangekyou Sharingan into Rinnegan - Naruto",
    "arquivo": "https://images.steamusercontent.com/ugc/2390935860965624320/A119D7CF4B1D349D25EB224B7AF20E6B5FACC5AC/",
-   "inscritos": 4636
+   "inscritos": 4637
   },
   "3320284444": {
    "titulo": "Shovel Knight Campfire - - Cozy",
@@ -193,7 +193,7 @@ window.AUTO = {
   "3257024148": {
    "titulo": "Pain - Rinnegan",
    "arquivo": "https://images.steamusercontent.com/ugc/2485503208843014788/65DABCFD7ADC655FC09D8AA107C979136AB45D0D/",
-   "inscritos": 64217
+   "inscritos": 64223
   },
   "3246186638": {
    "titulo": "Juice WRLD 999 - Car",
@@ -263,7 +263,7 @@ window.AUTO = {
   "3031570425": {
    "titulo": "Sunset at beach - Retrowave | Chill Wave Sound",
    "arquivo": "https://images.steamusercontent.com/ugc/2013727032342206333/DACC41A325F3D9D8E0C5DA855F15B3387297DB02/",
-   "inscritos": 27847
+   "inscritos": 27850
   },
   "3028781220": {
    "titulo": "Starfield Exploring Planets - Clock",
@@ -293,7 +293,7 @@ window.AUTO = {
   "3019953777": {
    "titulo": "Lucy Cyberpunk - | Rain | Cozy | Chill Rain Sound | Clock",
    "arquivo": "https://images.steamusercontent.com/ugc/2013725870353422979/70D6B6717FA7EBB65135458E36265EDF68F19FDB/",
-   "inscritos": 35771
+   "inscritos": 35772
   },
   "3019847273": {
    "titulo": "Soul Fighter Pyke - League of Legends",
@@ -306,7 +306,7 @@ window.AUTO = {
    "inscritos": 851
   }
  },
- "data": "December 31, 2026",
+ "data": "January 01, 2027",
  "arquivos": [
   {
    "titulo": "Deagle Efficiency",
