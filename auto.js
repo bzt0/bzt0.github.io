@@ -3,7 +3,7 @@ window.AUTO = {
   "3226114742": {
    "titulo": "Ghost - Call of Duty",
    "arquivo": "https://images.steamusercontent.com/ugc/2509143301625196105/6C8F3F71937CCB493A0D7A90012775AD008C5703/",
-   "inscritos": 92725
+   "inscritos": 92726
   },
   "3827106844": {
    "titulo": "Dragon Ball Gogeta Blue - Starry Sky",
@@ -13,7 +13,7 @@ window.AUTO = {
   "3485398969": {
    "titulo": "Sun portal aesthetic",
    "arquivo": "https://images.steamusercontent.com/ugc/9943803298564004466/7763DCCCC6723D56F2E4B229176CC1A51116EF35/",
-   "inscritos": 36335
+   "inscritos": 36336
   },
   "3481495704": {
    "titulo": "Hello World - Minimalist",
@@ -43,12 +43,12 @@ window.AUTO = {
   "3450061515": {
    "titulo": "Night gas station",
    "arquivo": "https://images.steamusercontent.com/ugc/38949527838583197/62B63E06AE75028E575D12C22B6DF8E508E2BE7E/",
-   "inscritos": 207
+   "inscritos": 206
   },
   "3434247972": {
    "titulo": "Jdm at Gas Station",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813293581081/E18D4536768806FA07F190EC8AA28E08C034F42B/",
-   "inscritos": 53748
+   "inscritos": 53747
   },
   "3431714819": {
    "titulo": "Travis Scott - Cactus Jack",
@@ -58,12 +58,12 @@ window.AUTO = {
   "3431686902": {
    "titulo": "Graduation - Kanye West",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813283945708/B4D5234AA5FE5B34C53986AF5790FFEF433DBD9C/",
-   "inscritos": 6091
+   "inscritos": 6093
   },
   "3431641168": {
    "titulo": "Heartless",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813283803276/39FFF7F79F301A5076B048A9544B4B8A4ACAB46B/",
-   "inscritos": 13676
+   "inscritos": 13677
   },
   "3430494363": {
    "titulo": "Maokai Totemic",
@@ -78,7 +78,7 @@ window.AUTO = {
   "3429932391": {
    "titulo": "Spider man NK",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276541365677/6CF28E6FBE4817A760135E6B38FD3FFD4CEF7F1B/",
-   "inscritos": 694
+   "inscritos": 695
   },
   "3429906678": {
    "titulo": "Uzumaki Naruto うずまきナルト",
@@ -118,7 +118,7 @@ window.AUTO = {
   "3429356011": {
    "titulo": "Kakashi manga",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276539105947/51BC01CED46AC12AEE02AC5039875E285DE8B7CB/",
-   "inscritos": 2389
+   "inscritos": 2390
   },
   "3424232879": {
    "titulo": "Topographic Effect",
@@ -128,7 +128,7 @@ window.AUTO = {
   "3423917649": {
    "titulo": "Black Topographic",
    "arquivo": "https://images.steamusercontent.com/ugc/38945545054656098/6B92B5E212F47E6B002550D618BF5D2D9FFD669A/",
-   "inscritos": 1432
+   "inscritos": 1433
   },
   "3373234644": {
    "titulo": "Ekko at Zaun - Arcane/League of legends",
@@ -193,7 +193,7 @@ window.AUTO = {
   "3257024148": {
    "titulo": "Pain - Rinnegan",
    "arquivo": "https://images.steamusercontent.com/ugc/2485503208843014788/65DABCFD7ADC655FC09D8AA107C979136AB45D0D/",
-   "inscritos": 64259
+   "inscritos": 64263
   },
   "3246186638": {
    "titulo": "Juice WRLD 999 - Car",
