@@ -3,7 +3,7 @@ window.AUTO = {
   "3226114742": {
    "titulo": "Ghost - Call of Duty",
    "arquivo": "https://images.steamusercontent.com/ugc/2509143301625196105/6C8F3F71937CCB493A0D7A90012775AD008C5703/",
-   "inscritos": 92729
+   "inscritos": 92731
   },
   "3827106844": {
    "titulo": "Dragon Ball Gogeta Blue - Starry Sky",
@@ -13,7 +13,7 @@ window.AUTO = {
   "3485398969": {
    "titulo": "Sun portal aesthetic",
    "arquivo": "https://images.steamusercontent.com/ugc/9943803298564004466/7763DCCCC6723D56F2E4B229176CC1A51116EF35/",
-   "inscritos": 36345
+   "inscritos": 36348
   },
   "3481495704": {
    "titulo": "Hello World - Minimalist",
@@ -48,7 +48,7 @@ window.AUTO = {
   "3434247972": {
    "titulo": "Jdm at Gas Station",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813293581081/E18D4536768806FA07F190EC8AA28E08C034F42B/",
-   "inscritos": 53753
+   "inscritos": 53754
   },
   "3431714819": {
    "titulo": "Travis Scott - Cactus Jack",
@@ -83,7 +83,7 @@ window.AUTO = {
   "3429906678": {
    "titulo": "Uzumaki Naruto うずまきナルト",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276541276508/ECFD896F230DB3C9189D1F8A79302B9300BD3668/",
-   "inscritos": 964
+   "inscritos": 963
   },
   "3429846597": {
    "titulo": "Sasuke Uchiha",
@@ -108,7 +108,7 @@ window.AUTO = {
   "3429459700": {
    "titulo": "Anime Girl",
    "arquivo": "https://images.steamusercontent.com/ugc/38946276539486478/D9853A7AB02743E168DCFAF4EAAA19609ED10B63/",
-   "inscritos": 136038
+   "inscritos": 136040
   },
   "3429391484": {
    "titulo": "Naruto Nike",
@@ -193,7 +193,7 @@ window.AUTO = {
   "3257024148": {
    "titulo": "Pain - Rinnegan",
    "arquivo": "https://images.steamusercontent.com/ugc/2485503208843014788/65DABCFD7ADC655FC09D8AA107C979136AB45D0D/",
-   "inscritos": 64274
+   "inscritos": 64275
   },
   "3246186638": {
    "titulo": "Juice WRLD 999 - Car",
@@ -278,7 +278,7 @@ window.AUTO = {
   "3025154861": {
    "titulo": "Minecraft Cozy House by Lake | Lake Sound |Clock | Customizable",
    "arquivo": "https://images.steamusercontent.com/ugc/2013726310655060401/256ABA73FD2FF651BBE104A2B4C42F8F7C4E9BD6/",
-   "inscritos": 2551
+   "inscritos": 2552
   },
   "3022402231": {
    "titulo": "La Tribonera - a tribo cuida da tribo",
@@ -293,7 +293,7 @@ window.AUTO = {
   "3019953777": {
    "titulo": "Lucy Cyberpunk - | Rain | Cozy | Chill Rain Sound | Clock",
    "arquivo": "https://images.steamusercontent.com/ugc/2013725870353422979/70D6B6717FA7EBB65135458E36265EDF68F19FDB/",
-   "inscritos": 35781
+   "inscritos": 35783
   },
   "3019847273": {
    "titulo": "Soul Fighter Pyke - League of Legends",
