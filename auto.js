@@ -3,12 +3,12 @@ window.AUTO = {
   "3226114742": {
    "titulo": "Ghost - Call of Duty",
    "arquivo": "https://images.steamusercontent.com/ugc/2509143301625196105/6C8F3F71937CCB493A0D7A90012775AD008C5703/",
-   "inscritos": 92728
+   "inscritos": 92729
   },
   "3827106844": {
    "titulo": "Dragon Ball Gogeta Blue - Starry Sky",
    "arquivo": "https://images.steamusercontent.com/ugc/10423902904831877324/C6D22531106F509C76CF10D3F5867AAFDD75D9E2/",
-   "inscritos": 144
+   "inscritos": 145
   },
   "3485398969": {
    "titulo": "Sun portal aesthetic",
@@ -58,7 +58,7 @@ window.AUTO = {
   "3431686902": {
    "titulo": "Graduation - Kanye West",
    "arquivo": "https://images.steamusercontent.com/ugc/38946813283945708/B4D5234AA5FE5B34C53986AF5790FFEF433DBD9C/",
-   "inscritos": 6099
+   "inscritos": 6100
   },
   "3431641168": {
    "titulo": "Heartless",
@@ -238,7 +238,7 @@ window.AUTO = {
   "3226926022": {
    "titulo": "Ahri - League of Legends",
    "arquivo": "https://images.steamusercontent.com/ugc/2509143301630552009/12DB89869386E1256F84AC891DA86C3B273982EC/",
-   "inscritos": 1568
+   "inscritos": 1569
   },
   "3226342952": {
    "titulo": "Yasuo at Sunrise - League of Legends",
@@ -263,7 +263,7 @@ window.AUTO = {
   "3031570425": {
    "titulo": "Sunset at beach - Retrowave | Chill Wave Sound",
    "arquivo": "https://images.steamusercontent.com/ugc/2013727032342206333/DACC41A325F3D9D8E0C5DA855F15B3387297DB02/",
-   "inscritos": 27867
+   "inscritos": 27868
   },
   "3028781220": {
    "titulo": "Starfield Exploring Planets - Clock",
